@@ -1,0 +1,20 @@
+{
+  "table": "tab3e_within_vs_external",
+  "script": "05_transfer/04b_within_competition.py",
+  "generated_at": "2026-12-12T13:00:22",
+  "rows": 18,
+  "columns": [
+    "competition_key",
+    "n",
+    "gain_position_within",
+    "gain_position_within_ci",
+    "gain_path_within",
+    "gain_path_within_ci",
+    "gain_path_within_p",
+    "gain_position_external",
+    "gain_path_external",
+    "retention_position",
+    "retention_path",
+    "delta_ll_M1_within_to_external"
+  ]
+}

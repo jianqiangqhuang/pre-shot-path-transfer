@@ -1,0 +1,12 @@
+{
+  "table": "tabS10_ece_aggregation",
+  "script": "07_figures_tables/07c_ece_aggregation.py",
+  "generated_at": "2026-12-14T22:12:13",
+  "rows": 12,
+  "columns": [
+    "quantity",
+    "value",
+    "n_boot",
+    "detail"
+  ]
+}

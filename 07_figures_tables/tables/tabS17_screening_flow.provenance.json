@@ -1,0 +1,16 @@
+{
+  "table": "tabS17_screening_flow",
+  "script": "07_figures_tables/07d_review_addenda_2026-12-15.py",
+  "generated_at": "2026-12-15T21:39:01",
+  "rows": 20,
+  "columns": [
+    "competition_key",
+    "n_matches",
+    "total_shots",
+    "excluded_set_piece",
+    "excluded_penalty",
+    "main_shots",
+    "goals_main",
+    "retention_rate"
+  ]
+}

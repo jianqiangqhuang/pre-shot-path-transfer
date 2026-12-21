@@ -1,0 +1,16 @@
+{
+  "table": "tab5_recalibration",
+  "script": "06_calibration/05_calibration.py",
+  "generated_at": "2026-12-12T12:46:49",
+  "rows": 9,
+  "columns": [
+    "model",
+    "method",
+    "log_loss",
+    "brier",
+    "auc",
+    "ece",
+    "cal_slope",
+    "n"
+  ]
+}

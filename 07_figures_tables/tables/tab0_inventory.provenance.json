@@ -1,0 +1,26 @@
+{
+  "table": "tab0_inventory",
+  "script": "02_data/00_inventory.py",
+  "generated_at": "2026-12-12T12:16:12",
+  "rows": 19,
+  "columns": [
+    "competition_key",
+    "competition",
+    "season",
+    "gender",
+    "level",
+    "country",
+    "era",
+    "matches_in_repo",
+    "matches_parsed",
+    "shots",
+    "goals",
+    "penalties",
+    "set_piece_shots",
+    "open_play_shots",
+    "xg_coverage",
+    "mean_shots_per_match",
+    "goal_rate",
+    "open_play_share"
+  ]
+}

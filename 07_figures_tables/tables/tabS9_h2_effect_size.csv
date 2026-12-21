@@ -1,0 +1,2 @@
+n_pairs,median_diff,ci95_lo,ci95_hi,iqr_lo,iqr_hi,n_pos,n_neg,median_abs_diff,sign_test_min_concordant,n_boot,note
+16,0.0036,-0.0362,0.05,-0.0378,0.0508,8,8,0.0452,13,20000,between-target percentile bootstrap; unit = competition (not match)

@@ -1,0 +1,15 @@
+{
+  "table": "tab5c_recalibration_by_target",
+  "script": "06_calibration/05_calibration.py",
+  "generated_at": "2026-12-12T12:46:49",
+  "rows": 171,
+  "columns": [
+    "target",
+    "model",
+    "method",
+    "log_loss",
+    "ece",
+    "cal_slope",
+    "auc"
+  ]
+}

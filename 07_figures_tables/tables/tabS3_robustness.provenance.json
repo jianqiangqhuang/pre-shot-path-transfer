@@ -1,0 +1,23 @@
+{
+  "table": "tabS3_robustness",
+  "script": "07_figures_tables/07_robustness.py",
+  "generated_at": "2026-12-12T12:47:18",
+  "rows": 3,
+  "columns": [
+    "check",
+    "n",
+    "goal_rate",
+    "ll_B2",
+    "ll_M1",
+    "gain_path",
+    "brier_B2",
+    "brier_M1",
+    "auc_B2",
+    "auc_M1",
+    "ece10_M1",
+    "ece15_eqcount_M1",
+    "ece20_M1",
+    "ece20_eqcount_M1",
+    "ll_B3"
+  ]
+}

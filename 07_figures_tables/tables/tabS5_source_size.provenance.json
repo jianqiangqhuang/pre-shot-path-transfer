@@ -1,0 +1,16 @@
+{
+  "table": "tabS5_source_size",
+  "script": "07_figures_tables/07_robustness.py",
+  "generated_at": "2026-12-12T12:47:19",
+  "rows": 12,
+  "columns": [
+    "probe",
+    "C",
+    "n_train_shots",
+    "n_test_shots",
+    "ll_B2",
+    "ll_M1",
+    "gain_path",
+    "auc_M1"
+  ]
+}

@@ -1,0 +1,30 @@
+{
+  "table": "tab2_internal_performance",
+  "script": "04_modeling/03_train_cv.py",
+  "generated_at": "2026-12-12T12:45:18",
+  "rows": 8,
+  "columns": [
+    "model",
+    "features",
+    "n",
+    "n_events",
+    "goal_rate",
+    "log_loss",
+    "log_loss_lo",
+    "log_loss_hi",
+    "brier",
+    "brier_lo",
+    "brier_hi",
+    "auc",
+    "auc_lo",
+    "auc_hi",
+    "accuracy",
+    "ece",
+    "ece_eqcount",
+    "cal_intercept",
+    "cal_slope",
+    "murphy_rel",
+    "murphy_res",
+    "murphy_unc"
+  ]
+}

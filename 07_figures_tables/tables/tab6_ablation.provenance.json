@@ -1,0 +1,16 @@
+{
+  "table": "tab6_ablation",
+  "script": "06_calibration/05_calibration.py",
+  "generated_at": "2026-12-12T12:47:04",
+  "rows": 41,
+  "columns": [
+    "setting",
+    "eval",
+    "target",
+    "n_features",
+    "log_loss",
+    "brier",
+    "auc",
+    "ece"
+  ]
+}

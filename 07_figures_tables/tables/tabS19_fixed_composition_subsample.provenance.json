@@ -1,0 +1,20 @@
+{
+  "table": "tabS19_fixed_composition_subsample",
+  "script": "07_figures_tables/07d_review_addenda_2026-12-15.py",
+  "generated_at": "2026-12-16T09:32:43",
+  "rows": 18,
+  "columns": [
+    "setting",
+    "C_B2",
+    "C_M1",
+    "n_train",
+    "n_reps",
+    "gain_mean",
+    "gain_median",
+    "gain_sd",
+    "gain_p025",
+    "gain_p975",
+    "comp_maxdev_mean_pp",
+    "comp_maxdev_max_pp"
+  ]
+}

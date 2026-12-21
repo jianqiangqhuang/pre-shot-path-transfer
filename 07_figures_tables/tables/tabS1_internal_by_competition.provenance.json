@@ -1,0 +1,21 @@
+{
+  "table": "tabS1_internal_by_competition",
+  "script": "04_modeling/03_train_cv.py",
+  "generated_at": "2026-12-12T12:45:48",
+  "rows": 133,
+  "columns": [
+    "competition_key",
+    "model",
+    "n",
+    "goal_rate",
+    "log_loss",
+    "brier",
+    "auc",
+    "ece",
+    "cal_slope",
+    "murphy_rel",
+    "murphy_res",
+    "murphy_unc",
+    "murphy_brier_binned"
+  ]
+}

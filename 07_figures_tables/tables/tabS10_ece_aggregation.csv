@@ -1,0 +1,13 @@
+quantity,value,n_boot,detail
+ece_pooled_10bin,0.0072,0,all 19 LOO targets pooled; this is the number shown in fig.1 legend
+ece_per_target_mean,0.0203,0,unweighted mean of 19 per-target ECE; this is the number in table 5 / S2.6
+ece_per_target_min,0.0126,0,target PremierLeague_2015_16
+ece_per_target_p25,0.0158,0,
+ece_per_target_median,0.0191,0,
+ece_per_target_p75,0.0254,0,
+ece_per_target_max,0.0319,0,target AFCON_2023
+n_targets_above_threshold,7.0,0,"of 19 targets, ECE > 0.02"
+aggregation_gap,0.0131,0,per_target_mean - pooled; 40x larger than the 0.0003 excess over threshold
+subsample_80pct_center,0.0222,400,2.5-97.5 pct 0.0205-0.0240; fewer matches -> higher ECE
+subsample_50pct_center,0.027,400,2.5-97.5 pct 0.0236-0.0303; fewer matches -> higher ECE
+match_bootstrap_center,0.0269,1000,"2.5-97.5 pct 0.0236-0.0301; re-drawn matches duplicate rows, so the centre sits above the estimate and the interval cannot test 0.02"

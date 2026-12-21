@@ -1,0 +1,20 @@
+competition_key,competition,season,gender,level,country,era,matches_in_repo,matches_parsed,shots,goals,penalties,set_piece_shots,open_play_shots,xg_coverage,mean_shots_per_match,goal_rate,open_play_share
+FrauenBundesliga_2023_24,Frauen Bundesliga,2023/2024,female,domestic_top,Germany,2023-24,132,132,3300,407,34,1884,1382,1.0,25.0,0.1233,0.4188
+LigaF_2023_24,Liga F,2023/2024,female,domestic_top,Spain,2023-24,240,240,6166,740,52,3279,2835,1.0,25.6917,0.12,0.4598
+NWSL_2023,NWSL,2023,female,domestic_top,United States,2023,137,137,3530,334,40,1801,1689,1.0,25.7664,0.0946,0.4785
+SerieAWomen_2023_24,Serie A Women,2023/2024,female,domestic_top,Italy,2023-24,130,130,3734,393,47,1954,1733,1.0,28.7231,0.1052,0.4641
+WSL_2023_24,FA Women's Super League,2023/2024,female,domestic_top,England,2023-24,132,132,3529,420,23,1840,1666,1.0,26.7348,0.119,0.4721
+WomensEuro_2022,UEFA Women's Euro,2022,female,international_final,Europe,2022,31,31,881,91,10,461,410,1.0,28.4194,0.1033,0.4654
+WomensWorldCup_2019,Women's World Cup,2019,female,international_final,International,2019,52,52,1314,143,33,722,559,1.0,25.2692,0.1088,0.4254
+WomensWorldCup_2023,Women's World Cup,2023,female,international_final,International,2023,64,64,1678,184,70,922,686,1.0,26.2188,0.1097,0.4088
+ISL_2021_22,Indian Super League,2021/2022,male,domestic_emerging,India,2021-22,115,115,3095,345,42,1797,1256,1.0,26.913,0.1115,0.4058
+LaLiga_2015_16,La Liga,2015/2016,male,domestic_top,Spain,2015-16,380,380,9168,1014,97,5045,4026,1.0,24.1263,0.1106,0.4391
+Ligue1_2015_16,Ligue 1,2015/2016,male,domestic_top,France,2015-16,377,377,8814,916,91,4771,3952,1.0,23.3793,0.1039,0.4484
+PremierLeague_2015_16,Premier League,2015/2016,male,domestic_top,England,2015-16,380,380,9908,988,91,5352,4465,1.0,26.0737,0.0997,0.4506
+SerieA_2015_16,Serie A,2015/2016,male,domestic_top,Italy,2015-16,380,380,9998,951,121,5439,4438,1.0,26.3105,0.0951,0.4439
+AFCON_2023,African Cup of Nations,2023,male,international_final,Africa,2023-24,52,52,1244,159,82,687,475,1.0,23.9231,0.1278,0.3818
+CopaAmerica_2024,Copa America,2024,male,international_final,South America,2024,32,32,790,95,49,434,307,1.0,24.6875,0.1203,0.3886
+Euro_2020,UEFA Euro,2020,male,international_final,Europe,2020-21,51,51,1289,155,55,672,562,1.0,25.2745,0.1202,0.436
+Euro_2024,UEFA Euro,2024,male,international_final,Europe,2024,51,51,1340,126,36,698,606,1.0,26.2745,0.094,0.4522
+WorldCup_2018,FIFA World Cup,2018,male,international_final,International,2018,64,64,1706,183,68,845,793,1.0,26.6562,0.1073,0.4648
+WorldCup_2022,FIFA World Cup,2022,male,international_final,International,2022,64,64,1494,195,64,806,624,1.0,23.3438,0.1305,0.4177

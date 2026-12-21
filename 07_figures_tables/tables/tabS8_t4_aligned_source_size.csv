@@ -1,0 +1,10 @@
+probe,C,n_train_shots,n_train_matches,n_test_shots,ll_B2,ll_M1,gain_path,auc_M1
+S8_aligned_women_source_size,1.0,559,52,686,0.3036,0.3504,-0.04679,0.6829
+S8_aligned_women_source_size,1.0,900,341,686,0.3041,0.3148,-0.01077,0.7058
+S8_aligned_women_source_size,1.0,1300,534,686,0.3117,0.3285,-0.01679,0.6828
+S8_aligned_women_source_size,1.0,1900,692,686,0.3116,0.3198,-0.00815,0.6989
+S8_aligned_women_source_size,1.0,2800,798,686,0.3113,0.3216,-0.01034,0.6882
+S8_aligned_women_source_size,1.0,4200,844,686,0.3,0.302,-0.00205,0.7289
+S8_aligned_women_source_size,1.0,6200,851,686,0.2998,0.2999,-0.00017,0.7317
+S8_aligned_women_source_size,1.0,9000,854,686,0.2984,0.2947,0.00367,0.7469
+S8_aligned_women_source_size,1.0,10274,854,686,0.2984,0.2943,0.00411,0.7488

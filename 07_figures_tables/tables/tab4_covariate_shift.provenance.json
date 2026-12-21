@@ -1,0 +1,26 @@
+{
+  "table": "tab4_covariate_shift",
+  "script": "05_transfer/04_transfer.py",
+  "generated_at": "2026-12-13T22:42:45",
+  "rows": 33,
+  "columns": [
+    "task_id",
+    "block",
+    "target",
+    "n_train",
+    "n_test",
+    "smd_absmedian_shot_geom",
+    "smd_absmedian_path_struct",
+    "smd_absmedian_last_pass",
+    "smd_absmedian_rhythm",
+    "smd_absmedian_context",
+    "ks_mean_shot_geom",
+    "ks_mean_path_struct",
+    "ks_mean_last_pass",
+    "ks_mean_rhythm",
+    "domain_auc_position",
+    "domain_auc_position_path",
+    "domain_auc_delta",
+    "path_shift_share"
+  ]
+}

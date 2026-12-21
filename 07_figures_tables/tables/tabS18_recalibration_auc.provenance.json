@@ -1,0 +1,14 @@
+{
+  "table": "tabS18_recalibration_auc",
+  "script": "07_figures_tables/07d_review_addenda_2026-12-15.py",
+  "generated_at": "2026-12-15T21:39:09",
+  "rows": 6,
+  "columns": [
+    "model",
+    "method",
+    "auc_target_merged",
+    "auc_within_fold",
+    "n_targets",
+    "n_repeats"
+  ]
+}

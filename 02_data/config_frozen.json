@@ -1,0 +1,300 @@
+{
+  "config_version": "1.0.0",
+  "frozen_at": "2026-12-12",
+  "purpose": "Frozen analysis configuration for the cross-competition transfer study of pre-shot passing paths. Any change to this file must be logged in data_source_log.md with a reason.",
+  "repo": {
+    "name": "hudl/open-data",
+    "raw_base": "https://raw.githubusercontent.com/hudl/open-data/master/",
+    "mirror_bases": [
+      "https://gh-proxy.com/https://raw.githubusercontent.com/hudl/open-data/master/",
+      "https://cdn.jsdelivr.net/gh/hudl/open-data@master/"
+    ],
+    "download_bases": [
+      "https://gh-proxy.com/https://raw.githubusercontent.com/hudl/open-data/master/",
+      "https://cdn.jsdelivr.net/gh/hudl/open-data@master/",
+      "https://raw.githubusercontent.com/hudl/open-data/master/"
+    ]
+  },
+  "competitions": [
+    {
+      "key": "LaLiga_2015_16",
+      "competition_id": 11,
+      "season_id": 27,
+      "name": "La Liga",
+      "season": "2015/2016",
+      "gender": "male",
+      "level": "domestic_top",
+      "country": "Spain",
+      "era": "2015-16"
+    },
+    {
+      "key": "PremierLeague_2015_16",
+      "competition_id": 2,
+      "season_id": 27,
+      "name": "Premier League",
+      "season": "2015/2016",
+      "gender": "male",
+      "level": "domestic_top",
+      "country": "England",
+      "era": "2015-16"
+    },
+    {
+      "key": "SerieA_2015_16",
+      "competition_id": 12,
+      "season_id": 27,
+      "name": "Serie A",
+      "season": "2015/2016",
+      "gender": "male",
+      "level": "domestic_top",
+      "country": "Italy",
+      "era": "2015-16"
+    },
+    {
+      "key": "Ligue1_2015_16",
+      "competition_id": 7,
+      "season_id": 27,
+      "name": "Ligue 1",
+      "season": "2015/2016",
+      "gender": "male",
+      "level": "domestic_top",
+      "country": "France",
+      "era": "2015-16"
+    },
+    {
+      "key": "ISL_2021_22",
+      "competition_id": 1238,
+      "season_id": 108,
+      "name": "Indian Super League",
+      "season": "2021/2022",
+      "gender": "male",
+      "level": "domestic_emerging",
+      "country": "India",
+      "era": "2021-22"
+    },
+    {
+      "key": "WorldCup_2018",
+      "competition_id": 43,
+      "season_id": 3,
+      "name": "FIFA World Cup",
+      "season": "2018",
+      "gender": "male",
+      "level": "international_final",
+      "country": "International",
+      "era": "2018"
+    },
+    {
+      "key": "WorldCup_2022",
+      "competition_id": 43,
+      "season_id": 106,
+      "name": "FIFA World Cup",
+      "season": "2022",
+      "gender": "male",
+      "level": "international_final",
+      "country": "International",
+      "era": "2022"
+    },
+    {
+      "key": "Euro_2020",
+      "competition_id": 55,
+      "season_id": 43,
+      "name": "UEFA Euro",
+      "season": "2020",
+      "gender": "male",
+      "level": "international_final",
+      "country": "Europe",
+      "era": "2020-21"
+    },
+    {
+      "key": "Euro_2024",
+      "competition_id": 55,
+      "season_id": 282,
+      "name": "UEFA Euro",
+      "season": "2024",
+      "gender": "male",
+      "level": "international_final",
+      "country": "Europe",
+      "era": "2024"
+    },
+    {
+      "key": "CopaAmerica_2024",
+      "competition_id": 223,
+      "season_id": 282,
+      "name": "Copa America",
+      "season": "2024",
+      "gender": "male",
+      "level": "international_final",
+      "country": "South America",
+      "era": "2024"
+    },
+    {
+      "key": "AFCON_2023",
+      "competition_id": 1267,
+      "season_id": 107,
+      "name": "African Cup of Nations",
+      "season": "2023",
+      "gender": "male",
+      "level": "international_final",
+      "country": "Africa",
+      "era": "2023-24"
+    },
+    {
+      "key": "LigaF_2023_24",
+      "competition_id": 182,
+      "season_id": 281,
+      "name": "Liga F",
+      "season": "2023/2024",
+      "gender": "female",
+      "level": "domestic_top",
+      "country": "Spain",
+      "era": "2023-24"
+    },
+    {
+      "key": "NWSL_2023",
+      "competition_id": 49,
+      "season_id": 107,
+      "name": "NWSL",
+      "season": "2023",
+      "gender": "female",
+      "level": "domestic_top",
+      "country": "United States",
+      "era": "2023"
+    },
+    {
+      "key": "WSL_2023_24",
+      "competition_id": 37,
+      "season_id": 281,
+      "name": "FA Women's Super League",
+      "season": "2023/2024",
+      "gender": "female",
+      "level": "domestic_top",
+      "country": "England",
+      "era": "2023-24"
+    },
+    {
+      "key": "FrauenBundesliga_2023_24",
+      "competition_id": 135,
+      "season_id": 281,
+      "name": "Frauen Bundesliga",
+      "season": "2023/2024",
+      "gender": "female",
+      "level": "domestic_top",
+      "country": "Germany",
+      "era": "2023-24"
+    },
+    {
+      "key": "SerieAWomen_2023_24",
+      "competition_id": 131,
+      "season_id": 281,
+      "name": "Serie A Women",
+      "season": "2023/2024",
+      "gender": "female",
+      "level": "domestic_top",
+      "country": "Italy",
+      "era": "2023-24"
+    },
+    {
+      "key": "WomensWorldCup_2019",
+      "competition_id": 72,
+      "season_id": 30,
+      "name": "Women's World Cup",
+      "season": "2019",
+      "gender": "female",
+      "level": "international_final",
+      "country": "International",
+      "era": "2019"
+    },
+    {
+      "key": "WomensWorldCup_2023",
+      "competition_id": 72,
+      "season_id": 107,
+      "name": "Women's World Cup",
+      "season": "2023",
+      "gender": "female",
+      "level": "international_final",
+      "country": "International",
+      "era": "2023"
+    },
+    {
+      "key": "WomensEuro_2022",
+      "competition_id": 53,
+      "season_id": 106,
+      "name": "UEFA Women's Euro",
+      "season": "2022",
+      "gender": "female",
+      "level": "international_final",
+      "country": "Europe",
+      "era": "2022"
+    }
+  ],
+  "sample_rules": {
+    "unit": "one shot event",
+    "group_key": "match_id",
+    "label": "shot.outcome.name == 'Goal'",
+    "main_sample": "open play only: exclude set-piece play_pattern (From Corner, From Free Kick, From Throw In, Set Piece, Penalty) and exclude Penalty shot type",
+    "possession_window": "same possession id as the shot, events with index strictly less than the shot index"
+  },
+  "seeds": {
+    "master": 20261212,
+    "cv_folds": 5,
+    "bootstrap_replicates": 1000
+  },
+  "metrics": {
+    "primary": [
+      "log_loss",
+      "brier"
+    ],
+    "secondary": [
+      "auc",
+      "accuracy"
+    ],
+    "calibration_bins": 10,
+    "calibration_bins_robustness": [
+      15,
+      20
+    ],
+    "decision_thresholds": {
+      "start": 0.02,
+      "stop": 0.6,
+      "step": 0.02
+    }
+  },
+  "cv": {
+    "inner_folds": 5,
+    "outer_folds": 5,
+    "group": "match_id",
+    "hyperparameter_grid": {
+      "logistic_C": [
+        0.01,
+        0.03,
+        0.1,
+        0.3,
+        1.0,
+        3.0
+      ],
+      "gbm_learning_rate": [
+        0.03,
+        0.05,
+        0.1
+      ],
+      "gbm_max_leaf_nodes": [
+        15,
+        31
+      ],
+      "gbm_l2_regularization": [
+        0.0,
+        1.0
+      ],
+      "gbm_max_iter": [
+        200,
+        400
+      ]
+    }
+  },
+  "download": {
+    "threads": 32,
+    "retries": 2,
+    "timeout_seconds": 60,
+    "fetch_lineups": false,
+    "fetch_360": false
+  }
+}

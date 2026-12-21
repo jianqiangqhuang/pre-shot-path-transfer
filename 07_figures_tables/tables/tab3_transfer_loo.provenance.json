@@ -1,0 +1,27 @@
+{
+  "table": "tab3_transfer_loo",
+  "script": "05_transfer/04_transfer.py",
+  "generated_at": "2026-12-13T22:42:45",
+  "rows": 19,
+  "columns": [
+    "target",
+    "n_test",
+    "n_matches",
+    "goal_rate",
+    "B1_auc",
+    "B2_auc",
+    "B3_auc",
+    "M1_auc",
+    "M2_auc",
+    "B1_brier",
+    "B2_brier",
+    "B3_brier",
+    "M1_brier",
+    "M2_brier",
+    "B1_log_loss",
+    "B2_log_loss",
+    "B3_log_loss",
+    "M1_log_loss",
+    "M2_log_loss"
+  ]
+}

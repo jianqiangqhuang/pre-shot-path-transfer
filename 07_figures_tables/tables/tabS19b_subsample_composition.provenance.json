@@ -1,0 +1,16 @@
+{
+  "table": "tabS19b_subsample_composition",
+  "script": "07_figures_tables/07d_review_addenda_2026-12-15.py",
+  "generated_at": "2026-12-16T09:32:43",
+  "rows": 1057,
+  "columns": [
+    "n_train",
+    "rep",
+    "competition_key",
+    "quota_floor",
+    "expected_prop",
+    "n_drawn",
+    "actual_prop",
+    "dev_pp"
+  ]
+}

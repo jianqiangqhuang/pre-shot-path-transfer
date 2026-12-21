@@ -1,0 +1,5 @@
+spec,log_loss,brier,auc
+M1,0.2795,0.0806,0.7974
+M1+competition_FE,0.2795,0.0806,0.797
+M1+competition+team_FE,0.2818,0.0812,0.792
+B2,0.2885,0.0832,0.7795

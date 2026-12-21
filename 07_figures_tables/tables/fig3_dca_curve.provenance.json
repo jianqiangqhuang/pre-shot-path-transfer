@@ -1,0 +1,11 @@
+{
+  "table": "fig3_dca_curve",
+  "script": "06_calibration/05_calibration.py",
+  "generated_at": "2026-12-12T12:35:55",
+  "rows": 270,
+  "columns": [
+    "curve",
+    "threshold",
+    "net_benefit"
+  ]
+}

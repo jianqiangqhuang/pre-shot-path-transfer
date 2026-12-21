@@ -1,0 +1,18 @@
+{
+  "table": "tabS3b_robustness_strata",
+  "script": "07_figures_tables/07_robustness.py",
+  "generated_at": "2026-12-12T12:47:18",
+  "rows": 11,
+  "columns": [
+    "stratum_type",
+    "stratum",
+    "n",
+    "goal_rate",
+    "ll_B2",
+    "ll_M1",
+    "gain_path",
+    "auc_B2",
+    "auc_M1",
+    "ece_M1"
+  ]
+}

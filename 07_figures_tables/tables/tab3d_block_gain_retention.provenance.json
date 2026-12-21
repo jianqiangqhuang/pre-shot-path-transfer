@@ -1,0 +1,17 @@
+{
+  "table": "tab3d_block_gain_retention",
+  "script": "05_transfer/04_transfer.py",
+  "generated_at": "2026-12-13T22:42:45",
+  "rows": 14,
+  "columns": [
+    "block",
+    "target",
+    "gain_position_int",
+    "gain_position_ext",
+    "gain_path_int",
+    "gain_path_ext",
+    "retention_position",
+    "retention_path",
+    "degradation_M1"
+  ]
+}

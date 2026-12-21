@@ -1,0 +1,17 @@
+{
+  "table": "tab3b_transfer_blocks",
+  "script": "05_transfer/04_transfer.py",
+  "generated_at": "2026-12-13T22:42:45",
+  "rows": 165,
+  "columns": [
+    "block",
+    "target",
+    "model",
+    "log_loss",
+    "brier",
+    "auc",
+    "ece",
+    "cal_slope",
+    "n_test"
+  ]
+}

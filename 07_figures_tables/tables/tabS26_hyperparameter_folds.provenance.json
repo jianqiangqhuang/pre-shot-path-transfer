@@ -1,0 +1,12 @@
+{
+  "table": "tabS26_hyperparameter_folds",
+  "script": "07_figures_tables/07f_hyperparameter_folds_2026-12-16.py",
+  "generated_at": "2026-12-16T22:19:18",
+  "rows": 42,
+  "columns": [
+    "model",
+    "outer_fold",
+    "selected_params",
+    "is_frozen_combination"
+  ]
+}

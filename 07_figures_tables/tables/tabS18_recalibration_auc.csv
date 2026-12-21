@@ -1,0 +1,7 @@
+model,method,auc_target_merged,auc_within_fold,n_targets,n_repeats
+B2,isotonic,0.7443,0.7631,19,3
+B2,none,0.7673,0.7682,19,3
+B2,platt,0.7601,0.7682,19,3
+M1,isotonic,0.7608,0.7783,19,3
+M1,none,0.7871,0.7879,19,3
+M1,platt,0.781,0.7879,19,3

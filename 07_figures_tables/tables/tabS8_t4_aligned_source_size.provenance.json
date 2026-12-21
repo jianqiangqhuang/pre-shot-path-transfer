@@ -1,0 +1,17 @@
+{
+  "table": "tabS8_t4_aligned_source_size",
+  "script": "07_figures_tables/07b_review_addenda.py",
+  "generated_at": "2026-12-13T22:51:06",
+  "rows": 9,
+  "columns": [
+    "probe",
+    "C",
+    "n_train_shots",
+    "n_train_matches",
+    "n_test_shots",
+    "ll_B2",
+    "ll_M1",
+    "gain_path",
+    "auc_M1"
+  ]
+}

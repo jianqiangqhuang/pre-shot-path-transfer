@@ -1,0 +1,19 @@
+{
+  "table": "tab2b_model_comparisons",
+  "script": "04_modeling/03_train_cv.py",
+  "generated_at": "2026-12-12T12:45:47",
+  "rows": 14,
+  "columns": [
+    "model_a",
+    "model_b",
+    "metric",
+    "diff",
+    "lo",
+    "hi",
+    "p_boot",
+    "auc_a",
+    "auc_b",
+    "delong_z",
+    "delong_p"
+  ]
+}

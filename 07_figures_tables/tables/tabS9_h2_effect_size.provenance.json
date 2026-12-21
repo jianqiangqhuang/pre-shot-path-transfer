@@ -1,0 +1,20 @@
+{
+  "table": "tabS9_h2_effect_size",
+  "script": "07_figures_tables/07b_review_addenda.py",
+  "generated_at": "2026-12-13T22:51:07",
+  "rows": 1,
+  "columns": [
+    "n_pairs",
+    "median_diff",
+    "ci95_lo",
+    "ci95_hi",
+    "iqr_lo",
+    "iqr_hi",
+    "n_pos",
+    "n_neg",
+    "median_abs_diff",
+    "sign_test_min_concordant",
+    "n_boot",
+    "note"
+  ]
+}

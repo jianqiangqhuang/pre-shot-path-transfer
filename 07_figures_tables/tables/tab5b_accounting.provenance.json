@@ -1,0 +1,20 @@
+{
+  "table": "tab5b_accounting",
+  "script": "06_calibration/05_calibration.py",
+  "generated_at": "2026-12-12T12:46:49",
+  "rows": 38,
+  "columns": [
+    "target",
+    "model",
+    "bs_internal_raw",
+    "bs_internal_binned",
+    "bs_external_raw",
+    "bs_external_binned",
+    "d_bs_binned",
+    "d_rel",
+    "d_res",
+    "d_unc",
+    "check_residual",
+    "rel_share_of_dbs"
+  ]
+}

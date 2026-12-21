@@ -1,0 +1,12 @@
+{
+  "table": "tabS4_threshold_grid",
+  "script": "07_figures_tables/07_robustness.py",
+  "generated_at": "2026-12-12T12:47:15",
+  "rows": 2,
+  "columns": [
+    "model",
+    "max_nb",
+    "nb_at_0.10",
+    "nb_at_0.20"
+  ]
+}

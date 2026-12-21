@@ -1,0 +1,29 @@
+{
+  "table": "tabS25_finalpass_split",
+  "script": "07_figures_tables/07e_finalpass_split_2026-12-16.py",
+  "generated_at": "2026-12-17T22:14:18",
+  "rows": 7,
+  "columns": [
+    "variant",
+    "n_features",
+    "n",
+    "log_loss",
+    "brier",
+    "auc",
+    "d_logloss_vs_B2",
+    "d_logloss_lo",
+    "d_logloss_hi",
+    "p_logloss",
+    "d_brier_vs_B2",
+    "d_brier_lo",
+    "d_brier_hi",
+    "d_logloss_addC_afterS",
+    "d_logloss_addC_afterS_lo",
+    "d_logloss_addC_afterS_hi",
+    "p_addC_afterS",
+    "d_logloss_addS_afterC",
+    "d_logloss_addS_afterC_lo",
+    "d_logloss_addS_afterC_hi",
+    "p_addS_afterC"
+  ]
+}

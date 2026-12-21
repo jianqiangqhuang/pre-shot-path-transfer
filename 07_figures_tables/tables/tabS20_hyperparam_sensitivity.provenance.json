@@ -1,0 +1,18 @@
+{
+  "table": "tabS20_hyperparam_sensitivity",
+  "script": "07_figures_tables/07d_review_addenda_2026-12-15.py",
+  "generated_at": "2026-12-15T21:39:51",
+  "rows": 33,
+  "columns": [
+    "block",
+    "target",
+    "n_train",
+    "n_test",
+    "gain_path_int",
+    "gain_path_frozen",
+    "gain_path_C1",
+    "diff_C1_minus_frozen",
+    "retention_path_frozen",
+    "retention_path_C1"
+  ]
+}

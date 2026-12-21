@@ -1,0 +1,12 @@
+{
+  "table": "tabS2_style_confound",
+  "script": "04_modeling/03_train_cv.py",
+  "generated_at": "2026-12-12T12:45:52",
+  "rows": 4,
+  "columns": [
+    "spec",
+    "log_loss",
+    "brier",
+    "auc"
+  ]
+}

@@ -1,0 +1,22 @@
+{
+  "table": "tab3c_gain_retention",
+  "script": "05_transfer/04_transfer.py",
+  "generated_at": "2026-12-13T22:42:45",
+  "rows": 19,
+  "columns": [
+    "target",
+    "ll_int_B2",
+    "ll_ext_B2",
+    "ll_int_M1",
+    "ll_ext_M1",
+    "gain_position_int",
+    "gain_position_ext",
+    "gain_path_int",
+    "gain_path_ext",
+    "retention_position",
+    "retention_path",
+    "retention_position_reliable",
+    "retention_path_reliable",
+    "degradation_total"
+  ]
+}
